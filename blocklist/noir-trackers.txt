@@ -1,5 +1,5 @@
-! noir-phone tracker blocklist — 2026-11-29
-! 来源：本机 374 个安装包 / 222 个 TRACKER 域名中筛出 205 个
+! noir-phone tracker blocklist — 2026-11-30
+! 来源：本机 374 个安装包 / 228 个 TRACKER 域名中筛出 211 个
 ! 只含遥测/广告/崩溃上报域名；支付/登录/推送/验证码类已移到 noir-caution.txt
 ! 用法：AdGuard / AdGuard Home → 过滤器 → 自定义规则 → 粘贴本文件全部内容
 metrics-drcn.dt.hihonorcloud.com
@@ -8,8 +8,8 @@ metrics-ad-drcn.dt.hihonorcloud.com
 api-access.pangolin-sdk-toutiao.com
 applog.snssdk.com
 apmplus.volces.com
-ad.toutiao.com
 applog.zijieapi.com
+ad.toutiao.com
 applog.uc.cn
 gjapplog.ucweb.com
 5log-api.pangolin-sdk-toutiao-b.com
@@ -20,16 +20,19 @@ developer.umeng.com
 ichannel.snssdk.com
 log.snssdk.com
 metrics-test-drcn.dt.hihonorcloud.com
+api.snssdk.com
 aspect-upush.umeng.com
 applog.lc.quark.cn
 rtapplog.snssdk.com
 rtlog.snssdk.com
 manual.sensorsdata.cn
-api.snssdk.com
-cnlogs.umeng.com
 abtest-ch.snssdk.com
 ad.zijieapi.com
 aweme.snssdk.com
+cnlogs.umeng.com
+ccs.umeng.com
+ecom.snssdk.com
+frontier.snssdk.com
 h-adashx.ut.taobao.com
 norma-external-collect.meizu.com
 alogsus.umeng.com
@@ -38,13 +41,11 @@ success.ctobsnssdk.com
 tobapplog.ctobsnssdk.com
 toblog.ctobsnssdk.com
 www.pangle.cn
-ccs.umeng.com
 metrics-drru.dt.hihonorcloud.com
 metrics.dt.hihonorcloud.com
-ecom.snssdk.com
 effect.snssdk.com
-frontier.snssdk.com
 static.doubleclick.net
+boe.i.snssdk.com
 is.snssdk.com
 ad.e.waimai.sankuai.com
 babel-statistics-android.dreport.meituan.net
@@ -65,8 +66,8 @@ toblog-alink.ctobsnssdk.com
 metrics-dre.dt.hihonorcloud.com
 b.stats.paypal.com
 athena-api.oceanengine.com
+hotsoon.snssdk.com
 ib.snssdk.com
-boe.i.snssdk.com
 clue.oceanengine.com
 dpprofile.snssdk.com
 jsb.snssdk.com
@@ -79,9 +80,11 @@ mobile.umeng.com
 oauth2.umeng.com
 resolve.umeng.com
 sss.umeng.com
+audid.umeng.com
 3log-api.pangolin-sdk-toutiao.com
 app-monitor.ele.me
 collect.ux.21cn.com
+bsync.snssdk.com
 ads.youtube.com
 www.google-analytics.com
 vodreport.qcloud.com
@@ -100,7 +103,6 @@ f-cashloan.snssdk.com
 frontier-aweme.snssdk.com
 gate.snssdk.com
 haohuo.snssdk.com
-hotsoon.snssdk.com
 collector.weiyun.com
 crash-reporting.yy.com
 metrics-drcn.security.hihonorcloud.com
@@ -171,7 +173,6 @@ log.byteoversea.com
 ads.service.kgidc.cn
 ads.service.kugou.com
 adashx.ut.youku.com
-audid.umeng.com
 h.cn-wulanchabu.log.aliyuncs.com
 aes-1.cn-wulanchabu.log.aliyuncs.com
 adashx4yt.m.taobao.com
@@ -200,10 +201,15 @@ ads5-normal-lq.zijieapi.com
 boe-ic.snssdk.com
 feedback-c.zijieapi.com
 i-boe.snssdk.com
-bsync.snssdk.com
 gecko.zijieapi.com
 ic.snssdk.com
 imapi-oth.zijieapi.com
+cg.oceanengine.com
+csp.snssdk.com
+ad.byted.org
+ad.bytedanceapi.com
+analytics.volcengineapi.com
+bytereplay.zijieapi.com
 ad.12306.cn
 up4.ucweb.com
 report-sams-qa.ghsmpwalmart.com
