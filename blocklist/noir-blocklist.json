@@ -1,11 +1,11 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-11-30T02:31:36.213Z",
+ "generatedAt": "2026-12-01T02:33:28.607Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
-  "total_trackers": 228,
-  "blocked": 211,
+  "total_trackers": 222,
+  "blocked": 205,
   "caution": 17
  },
  "entries": [
@@ -34,12 +34,12 @@
    "apps": 11
   },
   {
-   "host": "applog.zijieapi.com",
+   "host": "ad.toutiao.com",
    "apps": 11
   },
   {
-   "host": "ad.toutiao.com",
-   "apps": 11
+   "host": "applog.zijieapi.com",
+   "apps": 10
   },
   {
    "host": "applog.uc.cn",
@@ -82,10 +82,6 @@
    "apps": 6
   },
   {
-   "host": "api.snssdk.com",
-   "apps": 6
-  },
-  {
    "host": "aspect-upush.umeng.com",
    "apps": 6
   },
@@ -106,15 +102,7 @@
    "apps": 5
   },
   {
-   "host": "abtest-ch.snssdk.com",
-   "apps": 5
-  },
-  {
-   "host": "ad.zijieapi.com",
-   "apps": 5
-  },
-  {
-   "host": "aweme.snssdk.com",
+   "host": "api.snssdk.com",
    "apps": 5
   },
   {
@@ -122,15 +110,15 @@
    "apps": 5
   },
   {
-   "host": "ccs.umeng.com",
-   "apps": 5
-  },
-  {
-   "host": "ecom.snssdk.com",
+   "host": "abtest-ch.snssdk.com",
    "apps": 4
   },
   {
-   "host": "frontier.snssdk.com",
+   "host": "ad.zijieapi.com",
+   "apps": 4
+  },
+  {
+   "host": "aweme.snssdk.com",
    "apps": 4
   },
   {
@@ -166,6 +154,10 @@
    "apps": 4
   },
   {
+   "host": "ccs.umeng.com",
+   "apps": 4
+  },
+  {
    "host": "metrics-drru.dt.hihonorcloud.com",
    "apps": 3
   },
@@ -174,15 +166,19 @@
    "apps": 3
   },
   {
+   "host": "ecom.snssdk.com",
+   "apps": 3
+  },
+  {
    "host": "effect.snssdk.com",
    "apps": 3
   },
   {
-   "host": "static.doubleclick.net",
+   "host": "frontier.snssdk.com",
    "apps": 3
   },
   {
-   "host": "boe.i.snssdk.com",
+   "host": "static.doubleclick.net",
    "apps": 3
   },
   {
@@ -266,11 +262,11 @@
    "apps": 2
   },
   {
-   "host": "hotsoon.snssdk.com",
+   "host": "ib.snssdk.com",
    "apps": 2
   },
   {
-   "host": "ib.snssdk.com",
+   "host": "boe.i.snssdk.com",
    "apps": 2
   },
   {
@@ -322,10 +318,6 @@
    "apps": 2
   },
   {
-   "host": "audid.umeng.com",
-   "apps": 2
-  },
-  {
    "host": "3log-api.pangolin-sdk-toutiao.com",
    "apps": 2
   },
@@ -335,10 +327,6 @@
   },
   {
    "host": "collect.ux.21cn.com",
-   "apps": 2
-  },
-  {
-   "host": "bsync.snssdk.com",
    "apps": 2
   },
   {
@@ -411,6 +399,10 @@
   },
   {
    "host": "haohuo.snssdk.com",
+   "apps": 1
+  },
+  {
+   "host": "hotsoon.snssdk.com",
    "apps": 1
   },
   {
@@ -694,6 +686,10 @@
    "apps": 1
   },
   {
+   "host": "audid.umeng.com",
+   "apps": 1
+  },
+  {
    "host": "h.cn-wulanchabu.log.aliyuncs.com",
    "apps": 1
   },
@@ -806,6 +802,10 @@
    "apps": 1
   },
   {
+   "host": "bsync.snssdk.com",
+   "apps": 1
+  },
+  {
    "host": "gecko.zijieapi.com",
    "apps": 1
   },
@@ -815,30 +815,6 @@
   },
   {
    "host": "imapi-oth.zijieapi.com",
-   "apps": 1
-  },
-  {
-   "host": "cg.oceanengine.com",
-   "apps": 1
-  },
-  {
-   "host": "csp.snssdk.com",
-   "apps": 1
-  },
-  {
-   "host": "ad.byted.org",
-   "apps": 1
-  },
-  {
-   "host": "ad.bytedanceapi.com",
-   "apps": 1
-  },
-  {
-   "host": "analytics.volcengineapi.com",
-   "apps": 1
-  },
-  {
-   "host": "bytereplay.zijieapi.com",
    "apps": 1
   },
   {
