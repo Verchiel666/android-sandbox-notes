@@ -1,11 +1,11 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-12-02T02:33:36.998Z",
+ "generatedAt": "2026-12-03T02:33:04.897Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
-  "total_trackers": 222,
-  "blocked": 205,
+  "total_trackers": 221,
+  "blocked": 204,
   "caution": 17
  },
  "entries": [
@@ -523,10 +523,6 @@
   },
   {
    "host": "dflow.log.hunantv.com",
-   "apps": 1
-  },
-  {
-   "host": "dolphin.log.mgtv.com",
    "apps": 1
   },
   {
