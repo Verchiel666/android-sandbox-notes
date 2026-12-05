@@ -1,4 +1,4 @@
-! noir-phone tracker blocklist — 2026-12-03
+! noir-phone tracker blocklist — 2026-12-05
 ! 来源：本机 374 个安装包 / 221 个 TRACKER 域名中筛出 204 个
 ! 只含遥测/广告/崩溃上报域名；支付/登录/推送/验证码类已移到 noir-caution.txt
 ! 用法：AdGuard / AdGuard Home → 过滤器 → 自定义规则 → 粘贴本文件全部内容
@@ -7,11 +7,11 @@ cgi.qplus.com
 metrics-ad-drcn.dt.hihonorcloud.com
 api-access.pangolin-sdk-toutiao.com
 applog.snssdk.com
-apmplus.volces.com
 ad.toutiao.com
-applog.zijieapi.com
+apmplus.volces.com
 applog.uc.cn
 gjapplog.ucweb.com
+applog.zijieapi.com
 5log-api.pangolin-sdk-toutiao-b.com
 applog.bytedance.net
 apps.oceanengine.com
@@ -29,7 +29,6 @@ api.snssdk.com
 cnlogs.umeng.com
 abtest-ch.snssdk.com
 ad.zijieapi.com
-aweme.snssdk.com
 h-adashx.ut.taobao.com
 norma-external-collect.meizu.com
 alogsus.umeng.com
@@ -41,6 +40,7 @@ www.pangle.cn
 ccs.umeng.com
 metrics-drru.dt.hihonorcloud.com
 metrics.dt.hihonorcloud.com
+aweme.snssdk.com
 ecom.snssdk.com
 effect.snssdk.com
 frontier.snssdk.com
@@ -140,7 +140,7 @@ tobapplog.volceapplog.com
 toblog.volceapplog.com
 anti-sdk-report-pre.m.jd.com
 anti-sdk-report.m.jd.com
-aweme-lq.snssdk.com
+beta-track-crisk.jd.com
 deeplink.umeng.com
 log.zijieapi.com
 rtlog.zijieapi.com
