@@ -1,5 +1,5 @@
-! noir-phone tracker blocklist — 2026-12-07
-! 来源：本机 377 个安装包 / 221 个 TRACKER 域名中筛出 204 个
+! noir-phone tracker blocklist — 2026-12-08
+! 来源：本机 377 个安装包 / 220 个 TRACKER 域名中筛出 203 个
 ! 只含遥测/广告/崩溃上报域名；支付/登录/推送/验证码类已移到 noir-caution.txt
 ! 用法：AdGuard / AdGuard Home → 过滤器 → 自定义规则 → 粘贴本文件全部内容
 metrics-drcn.dt.hihonorcloud.com
@@ -72,6 +72,7 @@ dpprofile.snssdk.com
 jsb.snssdk.com
 errnewlog.umeng.com
 errnewlogos.umeng.com
+log.yolinkmob.com
 adtrack.ucweb.com
 ad.maoyan.com
 www.umeng.com
@@ -120,7 +121,6 @@ da.statisticslinks.com
 eventtracking.hprtcloud.com
 log.ys7.com
 statistic.live.126.net
-tracking.v.tf.360.cn
 click.log.z3.cn
 aaid.umeng.com
 api.log.mgtv.com
@@ -175,7 +175,6 @@ h.cn-wulanchabu.log.aliyuncs.com
 aes-1.cn-wulanchabu.log.aliyuncs.com
 adashx4yt.m.taobao.com
 gj.track.uc.cn
-log.yolinkmob.com
 apmlog.snssdk.com
 cmonitor.iqiyi.com
 ping-monitor.shouji.sogou.com
