@@ -1,4 +1,4 @@
-! noir-phone tracker blocklist — 2026-12-08
+! noir-phone tracker blocklist — 2026-12-09
 ! 来源：本机 377 个安装包 / 220 个 TRACKER 域名中筛出 203 个
 ! 只含遥测/广告/崩溃上报域名；支付/登录/推送/验证码类已移到 noir-caution.txt
 ! 用法：AdGuard / AdGuard Home → 过滤器 → 自定义规则 → 粘贴本文件全部内容
