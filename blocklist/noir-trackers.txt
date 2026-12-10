@@ -1,5 +1,5 @@
-! noir-phone tracker blocklist — 2026-12-09
-! 来源：本机 377 个安装包 / 220 个 TRACKER 域名中筛出 203 个
+! noir-phone tracker blocklist — 2026-12-10
+! 来源：本机 377 个安装包 / 221 个 TRACKER 域名中筛出 204 个
 ! 只含遥测/广告/崩溃上报域名；支付/登录/推送/验证码类已移到 noir-caution.txt
 ! 用法：AdGuard / AdGuard Home → 过滤器 → 自定义规则 → 粘贴本文件全部内容
 metrics-drcn.dt.hihonorcloud.com
@@ -20,31 +20,31 @@ developer.umeng.com
 ichannel.snssdk.com
 log.snssdk.com
 metrics-test-drcn.dt.hihonorcloud.com
-aspect-upush.umeng.com
 applog.lc.quark.cn
+aspect-upush.umeng.com
 rtapplog.snssdk.com
 rtlog.snssdk.com
 manual.sensorsdata.cn
 api.snssdk.com
 cnlogs.umeng.com
-abtest-ch.snssdk.com
-ad.zijieapi.com
 h-adashx.ut.taobao.com
+ad.zijieapi.com
 norma-external-collect.meizu.com
-alogsus.umeng.com
-alogus.umeng.com
+abtest-ch.snssdk.com
 success.ctobsnssdk.com
 tobapplog.ctobsnssdk.com
 toblog.ctobsnssdk.com
 www.pangle.cn
 ccs.umeng.com
+alogsus.umeng.com
+alogus.umeng.com
 metrics-drru.dt.hihonorcloud.com
 metrics.dt.hihonorcloud.com
+static.doubleclick.net
 aweme.snssdk.com
+frontier.snssdk.com
 ecom.snssdk.com
 effect.snssdk.com
-frontier.snssdk.com
-static.doubleclick.net
 is.snssdk.com
 ad.e.waimai.sankuai.com
 babel-statistics-android.dreport.meituan.net
@@ -70,9 +70,6 @@ boe.i.snssdk.com
 clue.oceanengine.com
 dpprofile.snssdk.com
 jsb.snssdk.com
-errnewlog.umeng.com
-errnewlogos.umeng.com
-log.yolinkmob.com
 adtrack.ucweb.com
 ad.maoyan.com
 www.umeng.com
@@ -82,6 +79,9 @@ resolve.umeng.com
 sss.umeng.com
 3log-api.pangolin-sdk-toutiao.com
 app-monitor.ele.me
+log.yolinkmob.com
+errnewlog.umeng.com
+errnewlogos.umeng.com
 collect.ux.21cn.com
 ads.youtube.com
 www.google-analytics.com
@@ -89,6 +89,19 @@ vodreport.qcloud.com
 metrics1.data.hicloud.com
 crash.163.com
 static.feibotong.com
+collector.weiyun.com
+crash-reporting.yy.com
+metrics-drcn.security.hihonorcloud.com
+stats.minigame.com
+spider-tracker.xiaohongshu.com
+updatereport-dra.platform.hihonorcloud.com
+updatereport-drcn.platform.hihonorcloud.com
+updatereport-dre.platform.hihonorcloud.com
+updatereport-drru.platform.hihonorcloud.com
+updatereport.platform.hihonorcloud.com
+ad.oceanengine.com
+i-hl.snssdk.com
+imapi.snssdk.com
 ads.tiktok.com
 ar.snssdk.com
 ar.zijieapi.com
@@ -102,25 +115,6 @@ frontier-aweme.snssdk.com
 gate.snssdk.com
 haohuo.snssdk.com
 hotsoon.snssdk.com
-collector.weiyun.com
-crash-reporting.yy.com
-metrics-drcn.security.hihonorcloud.com
-spider-tracker.xiaohongshu.com
-updatereport-dra.platform.hihonorcloud.com
-updatereport-drcn.platform.hihonorcloud.com
-updatereport-dre.platform.hihonorcloud.com
-updatereport-drru.platform.hihonorcloud.com
-updatereport.platform.hihonorcloud.com
-ad.oceanengine.com
-i-hl.snssdk.com
-imapi.snssdk.com
-adx-bj.statisticslinks.com
-adx-strategy-api-cn.statisticslinks.com
-adx-tk-sz.statisticslinks.com
-da.statisticslinks.com
-eventtracking.hprtcloud.com
-log.ys7.com
-statistic.live.126.net
 click.log.z3.cn
 aaid.umeng.com
 api.log.mgtv.com
@@ -175,6 +169,13 @@ h.cn-wulanchabu.log.aliyuncs.com
 aes-1.cn-wulanchabu.log.aliyuncs.com
 adashx4yt.m.taobao.com
 gj.track.uc.cn
+adx-bj.statisticslinks.com
+adx-strategy-api-cn.statisticslinks.com
+adx-tk-sz.statisticslinks.com
+da.statisticslinks.com
+eventtracking.hprtcloud.com
+log.ys7.com
+statistic.live.126.net
 apmlog.snssdk.com
 cmonitor.iqiyi.com
 ping-monitor.shouji.sogou.com
