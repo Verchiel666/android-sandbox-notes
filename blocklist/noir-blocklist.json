@@ -1,11 +1,11 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-12-09T02:37:37.484Z",
+ "generatedAt": "2026-12-10T02:34:09.054Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
-  "total_trackers": 220,
-  "blocked": 203,
+  "total_trackers": 221,
+  "blocked": 204,
   "caution": 17
  },
  "entries": [
@@ -82,11 +82,11 @@
    "apps": 6
   },
   {
-   "host": "aspect-upush.umeng.com",
+   "host": "applog.lc.quark.cn",
    "apps": 6
   },
   {
-   "host": "applog.lc.quark.cn",
+   "host": "aspect-upush.umeng.com",
    "apps": 6
   },
   {
@@ -110,7 +110,7 @@
    "apps": 5
   },
   {
-   "host": "abtest-ch.snssdk.com",
+   "host": "h-adashx.ut.taobao.com",
    "apps": 4
   },
   {
@@ -118,19 +118,11 @@
    "apps": 4
   },
   {
-   "host": "h-adashx.ut.taobao.com",
-   "apps": 4
-  },
-  {
    "host": "norma-external-collect.meizu.com",
    "apps": 4
   },
   {
-   "host": "alogsus.umeng.com",
-   "apps": 4
-  },
-  {
-   "host": "alogus.umeng.com",
+   "host": "abtest-ch.snssdk.com",
    "apps": 4
   },
   {
@@ -154,6 +146,14 @@
    "apps": 4
   },
   {
+   "host": "alogsus.umeng.com",
+   "apps": 4
+  },
+  {
+   "host": "alogus.umeng.com",
+   "apps": 4
+  },
+  {
    "host": "metrics-drru.dt.hihonorcloud.com",
    "apps": 3
   },
@@ -162,7 +162,15 @@
    "apps": 3
   },
   {
+   "host": "static.doubleclick.net",
+   "apps": 3
+  },
+  {
    "host": "aweme.snssdk.com",
+   "apps": 3
+  },
+  {
+   "host": "frontier.snssdk.com",
    "apps": 3
   },
   {
@@ -171,14 +179,6 @@
   },
   {
    "host": "effect.snssdk.com",
-   "apps": 3
-  },
-  {
-   "host": "frontier.snssdk.com",
-   "apps": 3
-  },
-  {
-   "host": "static.doubleclick.net",
    "apps": 3
   },
   {
@@ -282,18 +282,6 @@
    "apps": 2
   },
   {
-   "host": "errnewlog.umeng.com",
-   "apps": 2
-  },
-  {
-   "host": "errnewlogos.umeng.com",
-   "apps": 2
-  },
-  {
-   "host": "log.yolinkmob.com",
-   "apps": 2
-  },
-  {
    "host": "adtrack.ucweb.com",
    "apps": 2
   },
@@ -330,6 +318,18 @@
    "apps": 2
   },
   {
+   "host": "log.yolinkmob.com",
+   "apps": 2
+  },
+  {
+   "host": "errnewlog.umeng.com",
+   "apps": 2
+  },
+  {
+   "host": "errnewlogos.umeng.com",
+   "apps": 2
+  },
+  {
    "host": "collect.ux.21cn.com",
    "apps": 2
   },
@@ -355,6 +355,58 @@
   },
   {
    "host": "static.feibotong.com",
+   "apps": 1
+  },
+  {
+   "host": "collector.weiyun.com",
+   "apps": 1
+  },
+  {
+   "host": "crash-reporting.yy.com",
+   "apps": 1
+  },
+  {
+   "host": "metrics-drcn.security.hihonorcloud.com",
+   "apps": 1
+  },
+  {
+   "host": "stats.minigame.com",
+   "apps": 1
+  },
+  {
+   "host": "spider-tracker.xiaohongshu.com",
+   "apps": 1
+  },
+  {
+   "host": "updatereport-dra.platform.hihonorcloud.com",
+   "apps": 1
+  },
+  {
+   "host": "updatereport-drcn.platform.hihonorcloud.com",
+   "apps": 1
+  },
+  {
+   "host": "updatereport-dre.platform.hihonorcloud.com",
+   "apps": 1
+  },
+  {
+   "host": "updatereport-drru.platform.hihonorcloud.com",
+   "apps": 1
+  },
+  {
+   "host": "updatereport.platform.hihonorcloud.com",
+   "apps": 1
+  },
+  {
+   "host": "ad.oceanengine.com",
+   "apps": 1
+  },
+  {
+   "host": "i-hl.snssdk.com",
+   "apps": 1
+  },
+  {
+   "host": "imapi.snssdk.com",
    "apps": 1
   },
   {
@@ -407,82 +459,6 @@
   },
   {
    "host": "hotsoon.snssdk.com",
-   "apps": 1
-  },
-  {
-   "host": "collector.weiyun.com",
-   "apps": 1
-  },
-  {
-   "host": "crash-reporting.yy.com",
-   "apps": 1
-  },
-  {
-   "host": "metrics-drcn.security.hihonorcloud.com",
-   "apps": 1
-  },
-  {
-   "host": "spider-tracker.xiaohongshu.com",
-   "apps": 1
-  },
-  {
-   "host": "updatereport-dra.platform.hihonorcloud.com",
-   "apps": 1
-  },
-  {
-   "host": "updatereport-drcn.platform.hihonorcloud.com",
-   "apps": 1
-  },
-  {
-   "host": "updatereport-dre.platform.hihonorcloud.com",
-   "apps": 1
-  },
-  {
-   "host": "updatereport-drru.platform.hihonorcloud.com",
-   "apps": 1
-  },
-  {
-   "host": "updatereport.platform.hihonorcloud.com",
-   "apps": 1
-  },
-  {
-   "host": "ad.oceanengine.com",
-   "apps": 1
-  },
-  {
-   "host": "i-hl.snssdk.com",
-   "apps": 1
-  },
-  {
-   "host": "imapi.snssdk.com",
-   "apps": 1
-  },
-  {
-   "host": "adx-bj.statisticslinks.com",
-   "apps": 1
-  },
-  {
-   "host": "adx-strategy-api-cn.statisticslinks.com",
-   "apps": 1
-  },
-  {
-   "host": "adx-tk-sz.statisticslinks.com",
-   "apps": 1
-  },
-  {
-   "host": "da.statisticslinks.com",
-   "apps": 1
-  },
-  {
-   "host": "eventtracking.hprtcloud.com",
-   "apps": 1
-  },
-  {
-   "host": "log.ys7.com",
-   "apps": 1
-  },
-  {
-   "host": "statistic.live.126.net",
    "apps": 1
   },
   {
@@ -699,6 +675,34 @@
   },
   {
    "host": "gj.track.uc.cn",
+   "apps": 1
+  },
+  {
+   "host": "adx-bj.statisticslinks.com",
+   "apps": 1
+  },
+  {
+   "host": "adx-strategy-api-cn.statisticslinks.com",
+   "apps": 1
+  },
+  {
+   "host": "adx-tk-sz.statisticslinks.com",
+   "apps": 1
+  },
+  {
+   "host": "da.statisticslinks.com",
+   "apps": 1
+  },
+  {
+   "host": "eventtracking.hprtcloud.com",
+   "apps": 1
+  },
+  {
+   "host": "log.ys7.com",
+   "apps": 1
+  },
+  {
+   "host": "statistic.live.126.net",
    "apps": 1
   },
   {
