@@ -1,6 +1,6 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-12-10T02:34:09.054Z",
+ "generatedAt": "2026-12-11T02:32:36.021Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
@@ -714,10 +714,6 @@
    "apps": 1
   },
   {
-   "host": "ping-monitor.shouji.sogou.com",
-   "apps": 1
-  },
-  {
    "host": "app-monitor.ar.elenet.me",
    "apps": 1
   },
@@ -731,6 +727,10 @@
   },
   {
    "host": "adtrack.xiaojukeji.com",
+   "apps": 1
+  },
+  {
+   "host": "ping-monitor.shouji.sogou.com",
    "apps": 1
   },
   {
