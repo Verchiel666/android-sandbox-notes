@@ -1,4 +1,4 @@
-# noir-phone tracker blocklist — 2026-12-10
+# noir-phone tracker blocklist — 2026-12-11
 0.0.0.0 metrics-drcn.dt.hihonorcloud.com
 0.0.0.0 cgi.qplus.com
 0.0.0.0 metrics-ad-drcn.dt.hihonorcloud.com
@@ -175,11 +175,11 @@
 0.0.0.0 statistic.live.126.net
 0.0.0.0 apmlog.snssdk.com
 0.0.0.0 cmonitor.iqiyi.com
-0.0.0.0 ping-monitor.shouji.sogou.com
 0.0.0.0 app-monitor.ar.elenet.me
 0.0.0.0 usertrack.alibaba-inc.com
 0.0.0.0 tracking.svc-nue.pushwoosh.com
 0.0.0.0 adtrack.xiaojukeji.com
+0.0.0.0 ping-monitor.shouji.sogou.com
 0.0.0.0 app.appsflyer.com
 0.0.0.0 analytics.oceanengine.com
 0.0.0.0 errlog.umeng.com
