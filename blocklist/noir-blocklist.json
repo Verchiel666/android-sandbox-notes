@@ -1,11 +1,11 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-12-11T02:32:36.021Z",
+ "generatedAt": "2026-12-12T02:31:44.748Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
-  "total_trackers": 221,
-  "blocked": 204,
+  "total_trackers": 224,
+  "blocked": 207,
   "caution": 17
  },
  "entries": [
@@ -22,12 +22,12 @@
    "apps": 15
   },
   {
-   "host": "api-access.pangolin-sdk-toutiao.com",
+   "host": "applog.snssdk.com",
    "apps": 13
   },
   {
-   "host": "applog.snssdk.com",
-   "apps": 13
+   "host": "api-access.pangolin-sdk-toutiao.com",
+   "apps": 12
   },
   {
    "host": "ad.toutiao.com",
@@ -502,6 +502,14 @@
    "apps": 1
   },
   {
+   "host": "dolphin.log.mgtv.com",
+   "apps": 1
+  },
+  {
+   "host": "ec-app.log.mgtv.com",
+   "apps": 1
+  },
+  {
    "host": "static.ymm56.com",
    "apps": 1
   },
@@ -823,6 +831,10 @@
   },
   {
    "host": "report-sams-qa.ghsmpwalmart.com",
+   "apps": 1
+  },
+  {
+   "host": "report-sams.walmartmobile.cn",
    "apps": 1
   }
  ]
