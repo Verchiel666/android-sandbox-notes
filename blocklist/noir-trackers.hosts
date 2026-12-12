@@ -1,9 +1,9 @@
-# noir-phone tracker blocklist — 2026-12-11
+# noir-phone tracker blocklist — 2026-12-12
 0.0.0.0 metrics-drcn.dt.hihonorcloud.com
 0.0.0.0 cgi.qplus.com
 0.0.0.0 metrics-ad-drcn.dt.hihonorcloud.com
-0.0.0.0 api-access.pangolin-sdk-toutiao.com
 0.0.0.0 applog.snssdk.com
+0.0.0.0 api-access.pangolin-sdk-toutiao.com
 0.0.0.0 ad.toutiao.com
 0.0.0.0 apmplus.volces.com
 0.0.0.0 applog.uc.cn
@@ -122,6 +122,8 @@
 0.0.0.0 crash.data.v2.mgtv.com
 0.0.0.0 crash.log.mgtv.com
 0.0.0.0 dflow.log.hunantv.com
+0.0.0.0 dolphin.log.mgtv.com
+0.0.0.0 ec-app.log.mgtv.com
 0.0.0.0 static.ymm56.com
 0.0.0.0 abtest.volceapplog.com
 0.0.0.0 alink.volceapplog.com
@@ -203,3 +205,4 @@
 0.0.0.0 ad.12306.cn
 0.0.0.0 up4.ucweb.com
 0.0.0.0 report-sams-qa.ghsmpwalmart.com
+0.0.0.0 report-sams.walmartmobile.cn
