@@ -1,6 +1,6 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-12-13T02:32:31.105Z",
+ "generatedAt": "2026-12-14T02:30:28.447Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
