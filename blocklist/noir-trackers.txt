@@ -1,4 +1,4 @@
-! noir-phone tracker blocklist — 2026-12-14
+! noir-phone tracker blocklist — 2026-12-15
 ! 来源：本机 377 个安装包 / 224 个 TRACKER 域名中筛出 207 个
 ! 只含遥测/广告/崩溃上报域名；支付/登录/推送/验证码类已移到 noir-caution.txt
 ! 用法：AdGuard / AdGuard Home → 过滤器 → 自定义规则 → 粘贴本文件全部内容
@@ -9,32 +9,32 @@ applog.snssdk.com
 api-access.pangolin-sdk-toutiao.com
 ad.toutiao.com
 apmplus.volces.com
-applog.uc.cn
-gjapplog.ucweb.com
-applog.zijieapi.com
 5log-api.pangolin-sdk-toutiao-b.com
 applog.bytedance.net
 apps.oceanengine.com
+applog.uc.cn
+gjapplog.ucweb.com
+applog.zijieapi.com
 i.snssdk.com
+log.snssdk.com
 developer.umeng.com
 ichannel.snssdk.com
-log.snssdk.com
 metrics-test-drcn.dt.hihonorcloud.com
-applog.lc.quark.cn
-aspect-upush.umeng.com
 rtapplog.snssdk.com
 rtlog.snssdk.com
+applog.lc.quark.cn
+aspect-upush.umeng.com
 manual.sensorsdata.cn
 api.snssdk.com
+success.ctobsnssdk.com
+tobapplog.ctobsnssdk.com
+toblog.ctobsnssdk.com
+www.pangle.cn
 cnlogs.umeng.com
 h-adashx.ut.taobao.com
 ad.zijieapi.com
 norma-external-collect.meizu.com
 abtest-ch.snssdk.com
-success.ctobsnssdk.com
-tobapplog.ctobsnssdk.com
-toblog.ctobsnssdk.com
-www.pangle.cn
 ccs.umeng.com
 alogsus.umeng.com
 alogus.umeng.com
