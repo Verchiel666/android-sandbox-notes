@@ -1,4 +1,4 @@
-# noir-phone tracker blocklist — 2026-12-16
+# noir-phone tracker blocklist — 2026-12-17
 0.0.0.0 metrics-drcn.dt.hihonorcloud.com
 0.0.0.0 cgi.qplus.com
 0.0.0.0 metrics-ad-drcn.dt.hihonorcloud.com
@@ -13,28 +13,31 @@
 0.0.0.0 gjapplog.ucweb.com
 0.0.0.0 applog.zijieapi.com
 0.0.0.0 i.snssdk.com
-0.0.0.0 log.snssdk.com
 0.0.0.0 developer.umeng.com
+0.0.0.0 log.snssdk.com
 0.0.0.0 ichannel.snssdk.com
 0.0.0.0 metrics-test-drcn.dt.hihonorcloud.com
 0.0.0.0 rtapplog.snssdk.com
 0.0.0.0 rtlog.snssdk.com
+0.0.0.0 api.snssdk.com
 0.0.0.0 applog.lc.quark.cn
 0.0.0.0 aspect-upush.umeng.com
 0.0.0.0 manual.sensorsdata.cn
-0.0.0.0 api.snssdk.com
 0.0.0.0 success.ctobsnssdk.com
 0.0.0.0 tobapplog.ctobsnssdk.com
 0.0.0.0 toblog.ctobsnssdk.com
 0.0.0.0 www.pangle.cn
 0.0.0.0 cnlogs.umeng.com
+0.0.0.0 alogsus.umeng.com
+0.0.0.0 alogus.umeng.com
 0.0.0.0 h-adashx.ut.taobao.com
 0.0.0.0 ad.zijieapi.com
 0.0.0.0 norma-external-collect.meizu.com
 0.0.0.0 abtest-ch.snssdk.com
+0.0.0.0 is.snssdk.com
 0.0.0.0 ccs.umeng.com
-0.0.0.0 alogsus.umeng.com
-0.0.0.0 alogus.umeng.com
+0.0.0.0 ulogs.umeng.com
+0.0.0.0 ulogs.umengcloud.com
 0.0.0.0 metrics-drru.dt.hihonorcloud.com
 0.0.0.0 metrics.dt.hihonorcloud.com
 0.0.0.0 static.doubleclick.net
@@ -42,7 +45,6 @@
 0.0.0.0 frontier.snssdk.com
 0.0.0.0 ecom.snssdk.com
 0.0.0.0 effect.snssdk.com
-0.0.0.0 is.snssdk.com
 0.0.0.0 ad.e.waimai.sankuai.com
 0.0.0.0 babel-statistics-android.dreport.meituan.net
 0.0.0.0 babel-statistics-android.dreport.zservey.com
@@ -52,8 +54,6 @@
 0.0.0.0 log.umsns.com
 0.0.0.0 pslog.umeng.com
 0.0.0.0 ucc.umeng.com
-0.0.0.0 ulogs.umeng.com
-0.0.0.0 ulogs.umengcloud.com
 0.0.0.0 utoken.umeng.com
 0.0.0.0 applog-perf.uc.cn
 0.0.0.0 metrics-basecloud-drcn.dt.hihonorcloud.com
@@ -74,12 +74,14 @@
 0.0.0.0 oauth2.umeng.com
 0.0.0.0 resolve.umeng.com
 0.0.0.0 sss.umeng.com
+0.0.0.0 plbslog.umeng.com
 0.0.0.0 3log-api.pangolin-sdk-toutiao.com
 0.0.0.0 app-monitor.ele.me
 0.0.0.0 log.yolinkmob.com
 0.0.0.0 errnewlog.umeng.com
 0.0.0.0 errnewlogos.umeng.com
 0.0.0.0 collect.ux.21cn.com
+0.0.0.0 analytics.oceanengine.com
 0.0.0.0 ads.youtube.com
 0.0.0.0 www.google-analytics.com
 0.0.0.0 vodreport.qcloud.com
@@ -139,7 +141,6 @@
 0.0.0.0 rtlog.zijieapi.com
 0.0.0.0 tp-pay.snssdk.com
 0.0.0.0 dsp.ads.umeng.com
-0.0.0.0 plbslog.umeng.com
 0.0.0.0 offmsg.umeng.com
 0.0.0.0 ssp.ads.umeng.com
 0.0.0.0 ad.wx.com
@@ -182,8 +183,17 @@
 0.0.0.0 tracking.svc-nue.pushwoosh.com
 0.0.0.0 adtrack.xiaojukeji.com
 0.0.0.0 ping-monitor.shouji.sogou.com
+0.0.0.0 ali.static.yximgs.com
+0.0.0.0 collect.m.kuaishou.com
+0.0.0.0 d2.static.yximgs.com
+0.0.0.0 isp-report.gifshow.com
+0.0.0.0 pl-report-zj.migufun.com
+0.0.0.0 pl-report.yuntiancloud.com
+0.0.0.0 static.yximgs.com
+0.0.0.0 tx.static.yximgs.com
+0.0.0.0 ali-ec.static.yximgs.com
+0.0.0.0 js-ec.static.yximgs.com
 0.0.0.0 app.appsflyer.com
-0.0.0.0 analytics.oceanengine.com
 0.0.0.0 errlog.umeng.com
 0.0.0.0 errlogos.umeng.com
 0.0.0.0 log.qchannel03.cn
@@ -206,3 +216,5 @@
 0.0.0.0 up4.ucweb.com
 0.0.0.0 report-sams-qa.ghsmpwalmart.com
 0.0.0.0 report-sams.walmartmobile.cn
+0.0.0.0 aloguf.umeng.com
+0.0.0.0 ouplog.umeng.com
