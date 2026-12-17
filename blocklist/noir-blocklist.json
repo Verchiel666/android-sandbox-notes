@@ -1,11 +1,11 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-12-16T02:35:08.036Z",
+ "generatedAt": "2026-12-17T02:32:29.770Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
-  "total_trackers": 224,
-  "blocked": 207,
+  "total_trackers": 236,
+  "blocked": 219,
   "caution": 17
  },
  "entries": [
@@ -15,7 +15,7 @@
   },
   {
    "host": "cgi.qplus.com",
-   "apps": 28
+   "apps": 29
   },
   {
    "host": "metrics-ad-drcn.dt.hihonorcloud.com",
@@ -66,11 +66,11 @@
    "apps": 8
   },
   {
-   "host": "log.snssdk.com",
-   "apps": 7
+   "host": "developer.umeng.com",
+   "apps": 8
   },
   {
-   "host": "developer.umeng.com",
+   "host": "log.snssdk.com",
    "apps": 7
   },
   {
@@ -90,6 +90,10 @@
    "apps": 6
   },
   {
+   "host": "api.snssdk.com",
+   "apps": 6
+  },
+  {
    "host": "applog.lc.quark.cn",
    "apps": 6
   },
@@ -99,10 +103,6 @@
   },
   {
    "host": "manual.sensorsdata.cn",
-   "apps": 5
-  },
-  {
-   "host": "api.snssdk.com",
    "apps": 5
   },
   {
@@ -126,6 +126,14 @@
    "apps": 5
   },
   {
+   "host": "alogsus.umeng.com",
+   "apps": 5
+  },
+  {
+   "host": "alogus.umeng.com",
+   "apps": 5
+  },
+  {
    "host": "h-adashx.ut.taobao.com",
    "apps": 4
   },
@@ -142,15 +150,19 @@
    "apps": 4
   },
   {
+   "host": "is.snssdk.com",
+   "apps": 4
+  },
+  {
    "host": "ccs.umeng.com",
    "apps": 4
   },
   {
-   "host": "alogsus.umeng.com",
+   "host": "ulogs.umeng.com",
    "apps": 4
   },
   {
-   "host": "alogus.umeng.com",
+   "host": "ulogs.umengcloud.com",
    "apps": 4
   },
   {
@@ -179,10 +191,6 @@
   },
   {
    "host": "effect.snssdk.com",
-   "apps": 3
-  },
-  {
-   "host": "is.snssdk.com",
    "apps": 3
   },
   {
@@ -219,14 +227,6 @@
   },
   {
    "host": "ucc.umeng.com",
-   "apps": 3
-  },
-  {
-   "host": "ulogs.umeng.com",
-   "apps": 3
-  },
-  {
-   "host": "ulogs.umengcloud.com",
    "apps": 3
   },
   {
@@ -310,6 +310,10 @@
    "apps": 2
   },
   {
+   "host": "plbslog.umeng.com",
+   "apps": 2
+  },
+  {
    "host": "3log-api.pangolin-sdk-toutiao.com",
    "apps": 2
   },
@@ -331,6 +335,10 @@
   },
   {
    "host": "collect.ux.21cn.com",
+   "apps": 2
+  },
+  {
+   "host": "analytics.oceanengine.com",
    "apps": 2
   },
   {
@@ -570,10 +578,6 @@
    "apps": 1
   },
   {
-   "host": "plbslog.umeng.com",
-   "apps": 1
-  },
-  {
    "host": "offmsg.umeng.com",
    "apps": 1
   },
@@ -742,11 +746,47 @@
    "apps": 1
   },
   {
-   "host": "app.appsflyer.com",
+   "host": "ali.static.yximgs.com",
    "apps": 1
   },
   {
-   "host": "analytics.oceanengine.com",
+   "host": "collect.m.kuaishou.com",
+   "apps": 1
+  },
+  {
+   "host": "d2.static.yximgs.com",
+   "apps": 1
+  },
+  {
+   "host": "isp-report.gifshow.com",
+   "apps": 1
+  },
+  {
+   "host": "pl-report-zj.migufun.com",
+   "apps": 1
+  },
+  {
+   "host": "pl-report.yuntiancloud.com",
+   "apps": 1
+  },
+  {
+   "host": "static.yximgs.com",
+   "apps": 1
+  },
+  {
+   "host": "tx.static.yximgs.com",
+   "apps": 1
+  },
+  {
+   "host": "ali-ec.static.yximgs.com",
+   "apps": 1
+  },
+  {
+   "host": "js-ec.static.yximgs.com",
+   "apps": 1
+  },
+  {
+   "host": "app.appsflyer.com",
    "apps": 1
   },
   {
@@ -835,6 +875,14 @@
   },
   {
    "host": "report-sams.walmartmobile.cn",
+   "apps": 1
+  },
+  {
+   "host": "aloguf.umeng.com",
+   "apps": 1
+  },
+  {
+   "host": "ouplog.umeng.com",
    "apps": 1
   }
  ]
