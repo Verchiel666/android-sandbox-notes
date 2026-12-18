@@ -1,4 +1,4 @@
-# noir-phone tracker blocklist — 2026-12-17
+# noir-phone tracker blocklist — 2026-12-18
 0.0.0.0 metrics-drcn.dt.hihonorcloud.com
 0.0.0.0 cgi.qplus.com
 0.0.0.0 metrics-ad-drcn.dt.hihonorcloud.com
@@ -125,7 +125,6 @@
 0.0.0.0 crash.log.mgtv.com
 0.0.0.0 dflow.log.hunantv.com
 0.0.0.0 dolphin.log.mgtv.com
-0.0.0.0 ec-app.log.mgtv.com
 0.0.0.0 static.ymm56.com
 0.0.0.0 abtest.volceapplog.com
 0.0.0.0 alink.volceapplog.com
