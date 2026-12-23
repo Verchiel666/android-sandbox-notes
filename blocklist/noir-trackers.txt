@@ -1,5 +1,5 @@
-! noir-phone tracker blocklist — 2026-12-22
-! 来源：本机 378 个安装包 / 235 个 TRACKER 域名中筛出 218 个
+! noir-phone tracker blocklist — 2026-12-23
+! 来源：本机 378 个安装包 / 236 个 TRACKER 域名中筛出 219 个
 ! 只含遥测/广告/崩溃上报域名；支付/登录/推送/验证码类已移到 noir-caution.txt
 ! 用法：AdGuard / AdGuard Home → 过滤器 → 自定义规则 → 粘贴本文件全部内容
 metrics-drcn.dt.hihonorcloud.com
@@ -7,14 +7,14 @@ cgi.qplus.com
 metrics-ad-drcn.dt.hihonorcloud.com
 applog.snssdk.com
 api-access.pangolin-sdk-toutiao.com
-ad.toutiao.com
 apmplus.volces.com
+ad.toutiao.com
+applog.zijieapi.com
 5log-api.pangolin-sdk-toutiao-b.com
 applog.bytedance.net
 apps.oceanengine.com
 applog.uc.cn
 gjapplog.ucweb.com
-applog.zijieapi.com
 i.snssdk.com
 developer.umeng.com
 log.snssdk.com
@@ -34,9 +34,10 @@ cnlogs.umeng.com
 alogsus.umeng.com
 alogus.umeng.com
 h-adashx.ut.taobao.com
-ad.zijieapi.com
-norma-external-collect.meizu.com
 abtest-ch.snssdk.com
+ad.zijieapi.com
+aweme.snssdk.com
+norma-external-collect.meizu.com
 is.snssdk.com
 ccs.umeng.com
 ulogs.umeng.com
@@ -44,7 +45,6 @@ ulogs.umengcloud.com
 metrics-drru.dt.hihonorcloud.com
 metrics.dt.hihonorcloud.com
 static.doubleclick.net
-aweme.snssdk.com
 frontier.snssdk.com
 ecom.snssdk.com
 effect.snssdk.com
@@ -101,6 +101,7 @@ updatereport-drcn.platform.hihonorcloud.com
 updatereport-dre.platform.hihonorcloud.com
 updatereport-drru.platform.hihonorcloud.com
 updatereport.platform.hihonorcloud.com
+aweme-lq.snssdk.com
 ad.oceanengine.com
 i-hl.snssdk.com
 imapi.snssdk.com
