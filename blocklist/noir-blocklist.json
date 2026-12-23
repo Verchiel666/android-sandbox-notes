@@ -1,11 +1,11 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-12-22T02:34:58.538Z",
+ "generatedAt": "2026-12-23T02:34:04.861Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
-  "total_trackers": 235,
-  "blocked": 218,
+  "total_trackers": 236,
+  "blocked": 219,
   "caution": 17
  },
  "entries": [
@@ -15,7 +15,7 @@
   },
   {
    "host": "cgi.qplus.com",
-   "apps": 29
+   "apps": 30
   },
   {
    "host": "metrics-ad-drcn.dt.hihonorcloud.com",
@@ -30,12 +30,16 @@
    "apps": 13
   },
   {
+   "host": "apmplus.volces.com",
+   "apps": 12
+  },
+  {
    "host": "ad.toutiao.com",
    "apps": 12
   },
   {
-   "host": "apmplus.volces.com",
-   "apps": 11
+   "host": "applog.zijieapi.com",
+   "apps": 10
   },
   {
    "host": "5log-api.pangolin-sdk-toutiao-b.com",
@@ -56,10 +60,6 @@
   {
    "host": "gjapplog.ucweb.com",
    "apps": 10
-  },
-  {
-   "host": "applog.zijieapi.com",
-   "apps": 9
   },
   {
    "host": "i.snssdk.com",
@@ -138,15 +138,19 @@
    "apps": 4
   },
   {
+   "host": "abtest-ch.snssdk.com",
+   "apps": 4
+  },
+  {
    "host": "ad.zijieapi.com",
    "apps": 4
   },
   {
-   "host": "norma-external-collect.meizu.com",
+   "host": "aweme.snssdk.com",
    "apps": 4
   },
   {
-   "host": "abtest-ch.snssdk.com",
+   "host": "norma-external-collect.meizu.com",
    "apps": 4
   },
   {
@@ -175,10 +179,6 @@
   },
   {
    "host": "static.doubleclick.net",
-   "apps": 3
-  },
-  {
-   "host": "aweme.snssdk.com",
    "apps": 3
   },
   {
@@ -403,6 +403,10 @@
   },
   {
    "host": "updatereport.platform.hihonorcloud.com",
+   "apps": 1
+  },
+  {
+   "host": "aweme-lq.snssdk.com",
    "apps": 1
   },
   {
