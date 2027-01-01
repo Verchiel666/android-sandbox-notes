@@ -1,4 +1,4 @@
-# noir-phone tracker blocklist — 2026-12-31
+# noir-phone tracker blocklist — 2027-01-01
 0.0.0.0 metrics-drcn.dt.hihonorcloud.com
 0.0.0.0 cgi.qplus.com
 0.0.0.0 metrics-ad-drcn.dt.hihonorcloud.com
@@ -19,10 +19,10 @@
 0.0.0.0 metrics-test-drcn.dt.hihonorcloud.com
 0.0.0.0 rtapplog.snssdk.com
 0.0.0.0 rtlog.snssdk.com
-0.0.0.0 api.snssdk.com
 0.0.0.0 applog.lc.quark.cn
 0.0.0.0 aspect-upush.umeng.com
 0.0.0.0 manual.sensorsdata.cn
+0.0.0.0 api.snssdk.com
 0.0.0.0 success.ctobsnssdk.com
 0.0.0.0 tobapplog.ctobsnssdk.com
 0.0.0.0 toblog.ctobsnssdk.com
@@ -35,7 +35,6 @@
 0.0.0.0 ad.zijieapi.com
 0.0.0.0 aweme.snssdk.com
 0.0.0.0 norma-external-collect.meizu.com
-0.0.0.0 is.snssdk.com
 0.0.0.0 ccs.umeng.com
 0.0.0.0 ulogs.umeng.com
 0.0.0.0 ulogs.umengcloud.com
@@ -45,6 +44,7 @@
 0.0.0.0 frontier.snssdk.com
 0.0.0.0 ecom.snssdk.com
 0.0.0.0 effect.snssdk.com
+0.0.0.0 is.snssdk.com
 0.0.0.0 ad.e.waimai.sankuai.com
 0.0.0.0 babel-statistics-android.dreport.meituan.net
 0.0.0.0 babel-statistics-android.dreport.zservey.com
@@ -213,7 +213,6 @@
 0.0.0.0 ic.snssdk.com
 0.0.0.0 imapi-oth.zijieapi.com
 0.0.0.0 ad.12306.cn
-0.0.0.0 up4.ucweb.com
 0.0.0.0 report-sams-qa.ghsmpwalmart.com
 0.0.0.0 report-sams.walmartmobile.cn
 0.0.0.0 aloguf.umeng.com
