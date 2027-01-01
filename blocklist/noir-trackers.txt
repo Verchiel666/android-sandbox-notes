@@ -1,5 +1,5 @@
-! noir-phone tracker blocklist — 2026-12-31
-! 来源：本机 380 个安装包 / 236 个 TRACKER 域名中筛出 219 个
+! noir-phone tracker blocklist — 2027-01-01
+! 来源：本机 379 个安装包 / 235 个 TRACKER 域名中筛出 218 个
 ! 只含遥测/广告/崩溃上报域名；支付/登录/推送/验证码类已移到 noir-caution.txt
 ! 用法：AdGuard / AdGuard Home → 过滤器 → 自定义规则 → 粘贴本文件全部内容
 metrics-drcn.dt.hihonorcloud.com
@@ -22,10 +22,10 @@ ichannel.snssdk.com
 metrics-test-drcn.dt.hihonorcloud.com
 rtapplog.snssdk.com
 rtlog.snssdk.com
-api.snssdk.com
 applog.lc.quark.cn
 aspect-upush.umeng.com
 manual.sensorsdata.cn
+api.snssdk.com
 success.ctobsnssdk.com
 tobapplog.ctobsnssdk.com
 toblog.ctobsnssdk.com
@@ -38,7 +38,6 @@ abtest-ch.snssdk.com
 ad.zijieapi.com
 aweme.snssdk.com
 norma-external-collect.meizu.com
-is.snssdk.com
 ccs.umeng.com
 ulogs.umeng.com
 ulogs.umengcloud.com
@@ -48,6 +47,7 @@ static.doubleclick.net
 frontier.snssdk.com
 ecom.snssdk.com
 effect.snssdk.com
+is.snssdk.com
 ad.e.waimai.sankuai.com
 babel-statistics-android.dreport.meituan.net
 babel-statistics-android.dreport.zservey.com
@@ -216,7 +216,6 @@ gecko.zijieapi.com
 ic.snssdk.com
 imapi-oth.zijieapi.com
 ad.12306.cn
-up4.ucweb.com
 report-sams-qa.ghsmpwalmart.com
 report-sams.walmartmobile.cn
 aloguf.umeng.com
