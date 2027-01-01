@@ -1,11 +1,11 @@
 {
  "name": "noir-phone tracker blocklist",
- "generatedAt": "2026-12-31T02:33:44.891Z",
+ "generatedAt": "2027-01-01T02:32:25.285Z",
  "device": "HONOR BKQ-AN20 / Android 17",
  "method": "APK dex + resources.arsc -> strings -> 域名分类（Verlintas/NOIR 规则）",
  "counts": {
-  "total_trackers": 236,
-  "blocked": 219,
+  "total_trackers": 235,
+  "blocked": 218,
   "caution": 17
  },
  "entries": [
@@ -15,7 +15,7 @@
   },
   {
    "host": "cgi.qplus.com",
-   "apps": 29
+   "apps": 28
   },
   {
    "host": "metrics-ad-drcn.dt.hihonorcloud.com",
@@ -55,11 +55,11 @@
   },
   {
    "host": "applog.uc.cn",
-   "apps": 10
+   "apps": 9
   },
   {
    "host": "gjapplog.ucweb.com",
-   "apps": 10
+   "apps": 9
   },
   {
    "host": "i.snssdk.com",
@@ -90,10 +90,6 @@
    "apps": 6
   },
   {
-   "host": "api.snssdk.com",
-   "apps": 6
-  },
-  {
    "host": "applog.lc.quark.cn",
    "apps": 6
   },
@@ -103,6 +99,10 @@
   },
   {
    "host": "manual.sensorsdata.cn",
+   "apps": 5
+  },
+  {
+   "host": "api.snssdk.com",
    "apps": 5
   },
   {
@@ -154,10 +154,6 @@
    "apps": 4
   },
   {
-   "host": "is.snssdk.com",
-   "apps": 4
-  },
-  {
    "host": "ccs.umeng.com",
    "apps": 4
   },
@@ -191,6 +187,10 @@
   },
   {
    "host": "effect.snssdk.com",
+   "apps": 3
+  },
+  {
+   "host": "is.snssdk.com",
    "apps": 3
   },
   {
@@ -863,10 +863,6 @@
   },
   {
    "host": "ad.12306.cn",
-   "apps": 1
-  },
-  {
-   "host": "up4.ucweb.com",
    "apps": 1
   },
   {
